@@ -1,8 +1,8 @@
 # Can You Hedge Your Flight Home?
 
-### ▶ [Open the interactive dashboard](https://lshteynblik3.github.io/kalshi_flight_hedging/)
+### ▶ [Open the interactive dashboard](https://lshteynblik3.github.io/flighthedge/)
 
-Pick any two of 32 US airports on the map to see cancellation odds, how well each Kalshi market would have hedged, and what it costs. No install needed. [Watch the film full-screen](https://lshteynblik3.github.io/kalshi_flight_hedging/web/#video).
+Pick any two of 32 US airports on the map to see cancellation odds, how well each Kalshi market would have hedged, and what it costs. No install needed. [Watch the film full-screen](https://lshteynblik3.github.io/flighthedge/web/#video).
 
 A Christmas lesson in hedging, told through a Georgia Tech student flying home from Atlanta. I fly home to San Juan, where it never snows, so this isn't my problem. But for a lot of my friends, snow decides whether they're home for Christmas.
 
